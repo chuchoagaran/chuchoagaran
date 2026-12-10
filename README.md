@@ -1,6 +1,7 @@
 ## Hi there 👋
 <img width="305" height="531" alt="image" src="https://github.com/user-attachments/assets/066604e0-5421-4de4-a8af-02b8ce3f6cd9" />
 
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=chuchoagaran)
 <!--
 **chuchoagaran/chuchoagaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
